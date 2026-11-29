@@ -134,7 +134,7 @@ export default {
     download: { title: '下载', version: '版本 {v}。免费，无需账号。', desc: '下载适用于 Mac（Apple Silicon 和 Intel）或 Windows 的 Diskshaper {v}。免费，无需账号，不上传任何内容。', mac: 'Mac', win: 'Windows', appleSilicon: 'Apple Silicon（M1 及更新）', intel: 'Intel 芯片 Mac', winBtn: '下载 Windows 版', first: '首次启动', checkH: '校验下载文件', checkP: '将下载文件的 SHA-256 校验值与下面的值对比。', sumMac: 'Mac（Apple Silicon）', sumIntel: 'Mac（Intel）', sumWin: 'Windows', all: '所有版本和源代码' },
     changelogPage: { title: '更新日志', h1: '更新日志', lead: '每个版本的变化。' },
     faqPage: { title: '常见问题', h1: '问题与解答' },
-    aboutPage: { title: '关于', whyH: '为什么做 Diskshaper', rulesH: '我们的原则', fs: '离线压缩、转换和修复任何文件。', cs: '离线生成自动字幕和 TikTok 风格字幕。', ws: '在任何应用中私密地修改和润色你的文字。', ss: '找出电脑变慢的原因，关掉自动启动的应用。', ls: '用滑块、蒙版和风格离线编辑照片和相机 RAW。', cl: '把长视频变成带字幕的竖屏短片，免费且离线。', mv: '把一切搬到新电脑：文件、应用和设置。' },
+    aboutPage: { title: '关于', whyH: '为什么做 Diskshaper', rulesH: '我们的原则', fs: '离线压缩、转换和修复任何文件。', cs: '离线生成自动字幕和 TikTok 风格字幕。', ws: '在任何应用中私密地修改和润色你的文字。', ss: '找出电脑变慢的原因，关掉自动启动的应用。', ls: '用滑块、蒙版和风格离线编辑照片和相机 RAW。', cl: '把长视频变成带字幕的竖屏短片，免费且离线。', dx: '在 Mac 上玩 Windows 游戏。', pa: '一个按键暂停 Mac 上的任何离线游戏。', mv: '把一切搬到新电脑：文件、应用和设置。' },
     supportPage: { title: '支持', h1: '支持', desc: '获取 Diskshaper 帮助或支持这个项目。', helpH: '遇到问题？', helpP: '发现了错误，或者 Diskshaper 应该找到却没找到的东西？请在 GitHub 上提交 issue，并说明你用的是 Mac 还是 PC。', helpBtn: '提交 issue', likeH: '喜欢吗？', likeP: 'Diskshaper 免费，并将一直免费。在 Ko-fi 打赏或在 GitHub 点个星，都能帮助它继续下去。', tip: '在 Ko-fi 打赏', star: '在 GitHub 点星' },
     privacyPage: { title: '隐私', h1: '隐私', updated: '更新于 {d}' },
     trash: { files: ['Media Cache Files', 'shadercache', 'Xcode_26.1.xip'], bin: '废纸篓', back: '放回原处' },
