@@ -13,6 +13,8 @@ const scan = DEMO ? demo.scan : real.scan;
 const diskInfo = DEMO ? async () => ({ total: 494.38e9, free: 21.4e9 }) : real.diskInfo;
 
 const IS_MAC = process.platform === 'darwin';
+// The publik edition (npm run dist:publik) opens with Sign in with publik. The normal build does not.
+const PUBLIK = require('../package.json').publikEdition === true || process.env.DISKSHAPER_PUBLIK === '1';
 // Tests can point the app at a throwaway settings folder.
 if (process.env.DISKSHAPER_USERDATA) app.setPath('userData', process.env.DISKSHAPER_USERDATA);
 let win;
@@ -25,7 +27,7 @@ let sizes = new Map();
 // Paths in the last space map (it is read-only: they can only be shown in Finder / File Explorer).
 let mapPaths = new Set();
 
-function create() {
+async function create() {
   nativeTheme.themeSource = 'dark';
   win = new BrowserWindow({
     width: 1180, height: 780, minWidth: 940, minHeight: 620,
@@ -39,6 +41,7 @@ function create() {
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, sandbox: true },
   });
   win.once('ready-to-show', () => win.show());
+  if (PUBLIK) { win.show(); await require('./publik-gate').publikGate(win); }
   // Web links (like hollowbit.dev) open in the browser, never inside the app.
   win.webContents.setWindowOpenHandler(({ url }) => { if (/^https:\/\//.test(url)) shell.openExternal(url); return { action: 'deny' }; });
   win.webContents.on('will-navigate', (e, url) => { if (!url.startsWith('file:')) { e.preventDefault(); if (/^https:\/\//.test(url)) shell.openExternal(url); } });

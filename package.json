@@ -1,7 +1,7 @@
 {
   "name": "diskshaper",
   "productName": "Diskshaper",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "See what's eating your storage and clean only what's safe. Free, offline, for Windows and Mac.",
   "main": "src/main.js",
   "private": true,
@@ -17,7 +17,9 @@
     "dist:mac": "electron-builder --mac --publish never",
     "dist:win": "electron-builder --win --publish never",
     "dist": "electron-builder --mac --win --publish never",
-    "site": "node site/build.mjs"
+    "site": "node site/build.mjs",
+    "dist:publik": "electron-builder --mac --win --publish never -c.extraMetadata.publikEdition=true -c.mac.artifactName='Diskshaper-${version}-mac-${arch}-publik.${ext}' -c.nsis.artifactName='Diskshaper-Setup-${version}-win-x64-publik.${ext}'",
+    "dist:publik:mac": "electron-builder --mac --publish never -c.extraMetadata.publikEdition=true -c.mac.artifactName='Diskshaper-${version}-mac-${arch}-publik.${ext}'"
   },
   "devDependencies": {
     "electron": "^33.4.11",
@@ -33,7 +35,8 @@
     "files": [
       "src/**/*",
       "assets/icon.png",
-      "package.json"
+      "package.json",
+      "publik-app-token.txt"
     ],
     "mac": {
       "target": [
