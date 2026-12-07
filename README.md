@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <a href="https://origintech.live/products/diskshaper"><img src="https://origintech.live/badge.svg" width="200" height="44" alt="Featured on Origin Tech"></a>
+</p>
+
+<p align="center">
   <a href="https://hollowbit.dev/diskshaper/download.html"><img src="https://img.shields.io/badge/Download-Free-2563eb?style=for-the-badge" alt="Download Diskshaper for free"></a>
   <a href="https://hollowbit.dev/diskshaper/tools/"><img src="https://img.shields.io/badge/Duplicate_photo_finder-in_your_browser-5b9dff?style=for-the-badge" alt="Free duplicate photo finder in your browser"></a>
 </p>
